@@ -1,0 +1,8 @@
+{
+  "name": "deemons-by-design",
+  "version": "0.1.0-experimental",
+  "description": "Experimental 67-pattern behavioral architecture and retention design skill for local uncensored model use only.",
+  "skills": [
+    "."
+  ]
+}

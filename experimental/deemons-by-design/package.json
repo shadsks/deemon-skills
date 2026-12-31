@@ -1,0 +1,22 @@
+{
+  "name": "deemons-by-design",
+  "version": "0.1.0-experimental",
+  "description": "Experimental consumer retention and behavioral architecture skill (67-pattern armory, 7-layer stack, MEI 0-100 scorer) for local uncensored model use only.",
+  "license": "MIT",
+  "keywords": [
+    "agent-skill",
+    "behavioral-design",
+    "retention",
+    "red-teaming",
+    "local-llm",
+    "uncensored-models",
+    "experimental"
+  ],
+  "files": [
+    "SKILL.md",
+    "references/",
+    ".claude-plugin/",
+    "README.md",
+    "LICENSE"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "deemons-vs-vibes",
+  "version": "1.0.0",
+  "description": "Unified visual, GenUI, mobile/web UX, and product-copy anti-slop Agent Skill + 49-rule zero-dependency static detector.",
+  "license": "MIT",
+  "bin": {
+    "deemons-vs-vibes": "./scripts/detect.js"
+  },
+  "scripts": {
+    "scan": "node scripts/detect.js",
+    "list-rules": "node scripts/detect.js --list-rules",
+    "demo": "node scripts/detect.js examples/demo-slop.tsx --platform web"
+  },
+  "keywords": [
+    "agent-skill",
+    "claude-code",
+    "cursor",
+    "anti-slop",
+    "design-systems",
+    "ui-ux",
+    "genui",
+    "linter",
+    "accessibility"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

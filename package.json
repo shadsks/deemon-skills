@@ -1,0 +1,28 @@
+{
+  "name": "deemon-skills",
+  "version": "0.1.0",
+  "description": "Agent skills collection maintained by shadsks. Deterministic UI/UX/GenUI craft checks plus opt-in experimental local-model skills.",
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shadsks/deemon-skills.git"
+  },
+  "scripts": {
+    "benchmark": "node scripts/benchmark.js",
+    "benchmark:json": "node scripts/benchmark.js --json",
+    "scan": "node skills/deemons-vs-vibes/scripts/detect.js",
+    "list-rules": "node skills/deemons-vs-vibes/scripts/detect.js --list-rules",
+    "demo": "node skills/deemons-vs-vibes/scripts/detect.js examples/before-slop.tsx"
+  },
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "cursor",
+    "codex",
+    "antigravity",
+    "design-systems",
+    "ui-audit",
+    "static-analysis"
+  ]
+}

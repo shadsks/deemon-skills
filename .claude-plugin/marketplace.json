@@ -1,0 +1,20 @@
+{
+  "name": "deemon-skills",
+  "owner": {
+    "name": "shadsks",
+    "url": "https://github.com/shadsks"
+  },
+  "metadata": {
+    "description": "Curated agent skills collection by shadsks. Production skills live under skills/; opt-in local-only research skills live under experimental/.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "deemons-vs-vibes",
+      "source": "./skills/deemons-vs-vibes",
+      "description": "Deterministic UI, GenUI, and product-copy audit skill with a 7-Surface Router, 49-rule zero-dependency scanner, and 0-100 Forensics Scorecard.",
+      "version": "1.0.0",
+      "category": "design"
+    }
+  ]
+}
